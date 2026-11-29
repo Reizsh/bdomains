@@ -1,0 +1,32 @@
+[Adblock Plus 2.0]
+! Title: Bdomains Normal
+! Description: Blocks ads/tracking/analytics domains.
+! Author: Reizsh
+! Homepage: https://github.com/Reizsh/bdomains
+! License: MIT
+
+||uxzw.club^
+||bystys.tech^
+||laztys.tech^
+||owxd.xyz^
+||rzdss.com^
+||baidioo.com^
+||hao123op.com^
+||o84tf0.ru^
+||gloryads.*^
+||lytest.tk^
+||ulog.dhgames.com^
+||puzzlejoytime.com^
+||mengkuta.com^
+||junglefrog.com^
+||v001sss.xyz^
+||furkank.*^
+||piojm.tech^
+||acnigv.com^
+||static-web.likeevideo.*^
+||stat.online.sberbank.ru^
+||ddp-mobile.online.sberbank.ru^
+||ris.promo^
+||sruner.com^
+||zkruner.com^
+||game-gm-log-server.jieyou.shop^
