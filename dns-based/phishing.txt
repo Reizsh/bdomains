@@ -1,0 +1,34 @@
+[Adblock Plus 2.0]
+! Title: Bdomains
+! Description: Blocks phishing domains.
+! Author: Reizsh
+! Homepage: https://github.com/Reizsh/bdomains
+! License: MIT
+
+||оzon.ru^
+||ozоn.ru^
+||оzоn.ru^
+||wildbеrries.ru^
+||wildberriеs.ru^
+||wildbеrriеs.ru^
+||wiIdbеrries.ru^
+||wiIdberriеs.ru^
+||wiIdbеrriеs.ru^
+||wіldbеrries.ru^
+||wіldberriеs.ru^
+||wіldbеrriеs.ru^
+||wіIdbеrries.ru^
+||wіIdberriеs.ru^
+||wіIdbеrriеs.ru^
+||wildbеrrіes.ru^
+||wildberrіеs.ru^
+||wildbеrrіеs.ru^
+||wiIdbеrrіes.ru^
+||wiIdberrіеs.ru^
+||wiIdbеrrіеs.ru^
+||wіldbеrrіes.ru^
+||wіldberrіеs.ru^
+||wіldbеrrіеs.ru^
+||wіIdbеrrіes.ru^
+||wіIdberrіеs.ru^
+||wіIdbеrrіеs.ru^
