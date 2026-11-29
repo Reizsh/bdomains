@@ -1,5 +1,5 @@
 [Adblock Plus 2.0]
-! Title: Bdomains
+! Title: Bdomains Phishing
 ! Description: Blocks phishing domains.
 ! Author: Reizsh
 ! Homepage: https://github.com/Reizsh/bdomains
