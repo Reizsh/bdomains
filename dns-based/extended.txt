@@ -1,0 +1,10 @@
+[Adblock Plus 2.0]
+! Title: Bdomains Extended
+! Description: Blocks more ads/tracking/analytics domains.
+! Author: Reizsh
+! Homepage: https://github.com/Reizsh/bdomains
+! License: MIT
+
+||api.vk.ru^
+||yandex.*^
+||yastatic.net^
