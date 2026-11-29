@@ -1,0 +1,8 @@
+[Adblock Plus 2.0]
+! Title: Bdomains Experimental
+! Description: Blocks all domains of the list.
+! Author: Reizsh
+! Homepage: https://github.com/Reizsh/bdomains
+! License: MIT
+
+||rmp-playable-*.s3.yandex.net^
