@@ -1,0 +1,9 @@
+[Adblock Plus 2.0]
+! Title: Bdomains Scam
+! Description: Blocks scam/fraud domains.
+! Author: Reizsh
+! Homepage: https://github.com/Reizsh/bdomains
+! License: MIT
+
+||ris.promo^
+||lovipodarki.ru^
