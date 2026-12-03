@@ -30,3 +30,4 @@
 ||sruner.com^
 ||zkruner.com^
 ||game-gm-log-server.jieyou.shop^
+||rmp-playable-*.s3.yandex.net^
