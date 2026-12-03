@@ -5,4 +5,4 @@
 ! Homepage: https://github.com/Reizsh/bdomains
 ! License: MIT
 
-||mpsbol.ant.sberbank.ru^
+||rhtat.like.video^
