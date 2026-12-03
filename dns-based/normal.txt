@@ -29,6 +29,16 @@
 ||sruner.com^
 ||zkruner.com^
 ||game-gm-log-server.jieyou.shop^
-||rmp-playable-*.s3.yandex.net^
+||rmp-playable-prod.s3.yandex.*^
+||rmp-playable-test.s3.yandex.*^
+||rmp-playable-stable.s3.yandex.*^
+||rmp-playable-canary.s3.yandex.*^
+||rmp-playable-beta.s3.yandex.*^
+||rmp-playable-dev.s3.yandex.*^
+||rmp-playable-stage.s3.yandex.*^
+||rmp-playable-v2.s3.yandex.*^
 ||yandex-ru-cdn.like-video.com^
 ||mpsbol.ant.sberbank.ru^
+||perfluence.net^
+||perfluence.io^
+||perfluence.ru^
