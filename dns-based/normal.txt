@@ -26,7 +26,6 @@
 ||static-web.likeevideo.*^
 ||stat.online.sberbank.ru^
 ||ddp-mobile.online.sberbank.ru^
-||ris.promo^
 ||sruner.com^
 ||zkruner.com^
 ||game-gm-log-server.jieyou.shop^
