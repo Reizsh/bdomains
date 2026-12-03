@@ -30,3 +30,5 @@
 ||zkruner.com^
 ||game-gm-log-server.jieyou.shop^
 ||rmp-playable-*.s3.yandex.net^
+||yandex-ru-cdn.like-video.com^
+||mpsbol.ant.sberbank.ru^
