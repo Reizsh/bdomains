@@ -6,3 +6,4 @@
 ! License: MIT
 
 ||rhtat.like.video^
+||config.highlightapps.io^
