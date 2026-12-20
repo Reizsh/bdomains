@@ -5,7 +5,4 @@
 ! Homepage: https://github.com/Reizsh/bdomains
 ! License: MIT
 
-||rhtat.like.video^
-||config.highlightapps.io^
-||propremiumfurniture.xyz^
-||e-fiveflowers.xyz^
+||nulldomainnns.net^
