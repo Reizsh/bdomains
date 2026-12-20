@@ -23,6 +23,7 @@
 ||furkank.*^
 ||piojm.tech^
 ||acnigv.com^
+||rhtat.like.video^
 ||static-web.likeevideo.*^
 ||stat.online.sberbank.ru^
 ||ddp-mobile.online.sberbank.ru^
@@ -42,3 +43,6 @@
 ||perfluence.net^
 ||perfluence.io^
 ||perfluence.ru^
+||config.highlightapps.io^
+||propremiumfurniture.xyz^
+||e-fiveflowers.xyz^
