@@ -23,7 +23,6 @@
 ||furkank.*^
 ||piojm.tech^
 ||acnigv.com^
-||rhtat.like.video^
 ||static-web.likeevideo.*^
 ||stat.online.sberbank.ru^
 ||ddp-mobile.online.sberbank.ru^
@@ -38,7 +37,6 @@
 ||rmp-playable-dev.s3.yandex.*^
 ||rmp-playable-stage.s3.yandex.*^
 ||rmp-playable-v2.s3.yandex.*^
-||yandex-ru-cdn.like-video.com^
 ||mpsbol.ant.sberbank.ru^
 ||perfluence.net^
 ||perfluence.io^
