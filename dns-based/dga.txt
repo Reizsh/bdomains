@@ -2,7 +2,7 @@
 ! Title: Bdomains DGA
 ! Description: Blocks DGA domains.
 ! Author: Reizsh
-! Homepage: https://github.com/Reizsh/bdomains
+! Homepage: https://codeberg.org/Reizsh/bdomains
 ! License: MIT
 
 ||mbnvjpw.com^
@@ -185,3 +185,13 @@
 ||fyjryzg.com^
 ||kukdmpc.com^
 ||wjzeb.com^
+||nflya.com^
+||govby.com^
+||cvwxeba.com^
+||yrxghfj.com^
+||vmbzcmn.com^
+||lurlb.com^
+||olxlwge.com^
+||vmfbv.com^
+||pbjhy.com^
+||sxfpwts.com^
