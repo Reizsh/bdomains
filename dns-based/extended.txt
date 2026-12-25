@@ -2,7 +2,7 @@
 ! Title: Bdomains Extended
 ! Description: Blocks more ads/tracking/analytics domains.
 ! Author: Reizsh
-! Homepage: https://github.com/Reizsh/bdomains
+! Homepage: https://codeberg.org/Reizsh/bdomains
 ! License: MIT
 
 ||api.vk.ru^
