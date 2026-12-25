@@ -2,6 +2,8 @@
   
 # Bdomains
 
+### Main repository: https://codeberg.org/Reizsh/bdomains
+
 </div>
 
 ###  Info
