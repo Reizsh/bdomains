@@ -2,7 +2,7 @@
 ! Title: Bdomains Experimental
 ! Description: Blocks all domains of the list.
 ! Author: Reizsh
-! Homepage: https://github.com/Reizsh/bdomains
+! Homepage: https://codeberg.org/Reizsh/bdomains
 ! License: MIT
 
-||nulldomainnns.net^
+||clashmoto.xyz^
