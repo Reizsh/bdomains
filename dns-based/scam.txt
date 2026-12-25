@@ -2,7 +2,7 @@
 ! Title: Bdomains Scam
 ! Description: Blocks scam/fraud domains.
 ! Author: Reizsh
-! Homepage: https://github.com/Reizsh/bdomains
+! Homepage: https://codeberg.org/Reizsh/bdomains
 ! License: MIT
 
 ||ris.promo^
